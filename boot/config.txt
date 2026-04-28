@@ -1,0 +1,11 @@
+# Architecture
+arm_64bit=1
+
+# UART — PL011 on GPIO 14/15, force 115200
+enable_uart=1
+uart_2ndstage=1
+init_uart_baud=115200
+
+#kernel
+kernel=Image
+device_tree=bcm2711-rpi-4-b.dtb
